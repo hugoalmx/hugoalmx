@@ -1,56 +1,33 @@
-# Olá, eu sou o Hugo Almeida  👋
+# Olá, eu sou o Hugo Almeida 👋
 
-### 🎓 Bacharel em Ciência da Computação | Fullstack Developer |
+**Desenvolvedor Full Stack** em João Pessoa, PB. Desenvolvo sistemas para quem ainda trabalha com ficha em papel, processo manual ou equipe sem sinal de internet.
 
-Sou um desenvolvedor apaixonado por transformar ideias em código e ritmos. Atualmente, estou no 8º período de Ciência da Computação, focando em arquitetura de software e soluções educacionais.
+Bacharel em Ciência da Computação pelo Unipê · Inglês avançado · Aberto a vagas e projetos remotos
 
----
+[LinkedIn](https://www.linkedin.com/in/hugo-halmeida/) · [contato.hugoalmeida@gmail.com](mailto:contato.hugoalmeida@gmail.com)
 
-### 🚀 No que estou trabalhando agora?
+## O que estou construindo
 
-* **NordesteEduca**: Desenvolvimento do meu TCC. Um ecossistema educacional construído com **Flutter & Dart**, integrando IA para auxiliar estudantes da região.
-* **Portfólio Pessoal**: Evoluindo meu hub de projetos utilizando **Angular & Bootstrap**.
+**CQPB** (código privado)
+Plataforma para apoiar a inspeção municipal e a formalização de pequenos produtores na Paraíba. Tem aplicativo de campo que funciona sem internet, sincronização automática, painel com mapa e acesso por perfil.
+`React` `Vite` `PWA` `IndexedDB` `PostgreSQL` `Supabase`
 
----
+**Plataforma de pedidos e entregas** (código privado)
+Cardápio digital, painel da equipe, despacho de entregadores e financeiro para restaurantes.
+`Next.js` `React` `Node.js` `PostgreSQL`
 
-### 🛠️ Toolbox Técnica
+## Projetos com código aberto
 
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Frontend** | Angular, React, Bootstrap, HTML5/CSS3, Next.js, Tailwind CSS |
-| **Mobile** | Flutter, Dart, React Native |
-| **Backend** | Python, SQL, Node.js, NestJs, Prisma ORM |
-| **Design/Prod** | Figma |
-| **DevOps & Ferramentas** | Docker / Docker Swarm, Git & GitHub, Gitlab |
----
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [EmailReader AI](https://github.com/hugoalmx/emailreaderai) | Lê, classifica e responde e-mails com IA | Python, Django |
+| [Pokédex](https://github.com/hugoalmx/pokedexdesafio) | Desafio técnico full stack | Next.js, NestJS, TypeScript |
+| [Karim Tattoo](https://github.com/hugoalmx/tattoosite) | Portfólio e orçamento por WhatsApp para tatuador | HTML, CSS, JavaScript |
+| [Controle de Motoboys](https://github.com/hugoalmx/sistemapizzariamotoboy2) | Registro de rotas e valores por entregador | JavaScript |
 
-## 📂 Projetos
+## Tecnologias
 
-| Projeto | Descrição | Tecnologias | Deploy |
-|---|---|---|---|
-| [🎵 TREVA LAB RECORDS](https://github.com/hugoalmx/CHECKLISThtmlcss) | Site institucional de uma gravadora independente de Trap e Rap, com player de áudio, vídeo embed e formulário de contato com barra de progresso dinâmica. | HTML5, CSS3, JavaScript | — |
-| [🔍 Auditoria Front-End](https://github.com/hugoalmx/auditoriarefatoracaocodigofrontend) | Atividades práticas de auditoria, refatoração e acessibilidade de código Front-End, cobrindo HTML semântico, checklist WCAG e boas práticas de CSS3. | HTML5, CSS3 | — |
-| [📖 Pokédex Desafio](https://github.com/hugoalmx/pokedexdesafio) | Pokédex full stack desenvolvida como desafio técnico, integrando front-end em Next.js com API em NestJS, com deploy na Vercel. | Next.js, NestJS, TypeScript | [🌐 Ver online](https://pokedexdesafio-indol.vercel.app) |
-| [📧 EmailReader AI](https://github.com/hugoalmx/emailreaderai) | Aplicação inteligente para leitura, classificação e análise de e-mails com IA, suportando arquivos `.txt` e `.pdf`, com geração automática de respostas. | Python, Django, NLTK | [🌐 Ver online](https://emalreaderai.onrender.com/) |
-
-### 📊 Estatísticas e Contatos
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/hugo-halmeida/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://instagram.com/hugoalmx">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://github.com/hugoalmx">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
----
-
-> "Transformando lógica em arte" 💻
-
-## 🐍 Jogo da Cobrinha
-
-![Snake animation](https://github.com/hugoalmx/hugoalmx/blob/output/github-contribution-grid-snake.svg)
+- **Front-end:** React, Next.js, Angular, TypeScript
+- **Back-end:** Node.js, NestJS, Java/Spring Boot, Python/Django, APIs REST
+- **Dados e infraestrutura:** PostgreSQL, Supabase, MySQL, MongoDB, Docker
+- **IA:** Claude Code e Codex no dia a dia; estudos em RAG e agentes
